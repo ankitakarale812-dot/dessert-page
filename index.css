@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h2{
+     text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+h2::before{
+   content: "";
+   background:linear-gradient(to right,red,blue,orange,pink,green,purple);
+   position: absolute;
+   bottom: 600px;
+   height: 0.6rem;
+   width:0px;
+   transition: width 0.3s ease-out;
+}
+
+h2:hover::before{
+    width: 120px;
+}
+
+#wrapper{
+    height: 80rem;
+    width: 100%;
+    background-color: bisque;
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 4rem;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(3,230px);
+    gap:30px;
+}
+
+#wrapper .card{
+    height: 17rem;
+    width: 12rem;
+    box-shadow: 1px 1px 1px black;
+    margin-top: 1rem;
+    border-radius: 6px;
+    margin-bottom:2px ;
+    
+}
+
+#wrapper .card img{
+    height: 10rem;
+    width: 100%;
+}
+#wrapper .card button{
+     height: 0.4rem;
+     width: 8rem;
+     text-align: center;
+     padding-bottom: 2rem;
+    font-size: 1rem;
+    border-radius: 20rem;
+
+}
+
+#wrapper .card button:hover{
+    cursor: pointer;
+    background-color: chocolate;
+}
+
+#wrapper .card figcaption{
+    color: gray;
+    size: 1.2rem;
+    padding-left: 1rem;
+}
+
+#wrapper .card p{
+    font-size: 1.2rem;
+    padding-left: 1rem;
+}
+
+#wrapper .card .price{
+    font-size: 1.3rem;
+    color:brown;
+    font-weight: bold;
+    padding-left: 1rem;
+}
+
+.cart{
+   height: 17rem;
+    width: 12rem;
+    box-shadow: 1px 1px 1px black;
+    margin-top: 1rem;
+    border-radius: 6px;
+    margin-bottom:2px ;  
+}
+
+.cart img{
+    height: 10rem;
+    width: 100%;
+}
+
+.cart h2{
+    color: brown;
+}
